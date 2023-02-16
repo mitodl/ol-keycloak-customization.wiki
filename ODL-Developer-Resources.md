@@ -39,7 +39,7 @@ The instructions below explain how to load a Keycloak configuration file which w
 The instructions in this section will walk you through configuring your local [mitxonline](https://github.com/mitodl/mitxonline) instance to work your local instance of Keycloak.
 
 1. It is assumed that you already have mitxonline up and running locally
-2. Check out the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
+2. Checkout the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
 3. Add the following to your `.env` file in `mitxonline`
 ```
 SOCIAL_AUTH_OIDC_OIDC_ENDPOINT =http://host.docker.internal:8080/realms/local-development/
@@ -60,6 +60,20 @@ AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/prot
 11. To give your user Django Admin permissions, go back to the Keycloak Administrative console and add your user to the `odl-client-django-admin` group.  Close the mitxonline browser (to end the session) and log back into mitxonline.  You will now have Django Admin access.
 
 ## Connecting local client with hosted Keycloak
+You can use the instructions in this section to connect your local mitxonline instance with the hosted instance of keycloak at https://keycloak-ci.odl.mit.edu/.
+1. Add the below information to your `.env` in mitxonline
+```
+SOCIAL_AUTH_OIDC_OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/master
+OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/master
+SOCIAL_AUTH_OIDC_KEY=mitxonline-client-id
+SOCIAL_AUTH_OIDC_SECRET={CLIENT_SECRET_FROM_KEYCLOAK}
+USERINFO_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/userinfo
+ACCESS_TOKEN_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/token
+AUTHORIZATION_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/auth
+```
+2. Get the value for `CLIENT_SECRET_FROM_KEYCLOAK` from another team member or find the client in the Keycloak Administrative Console
+3. Checkout the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
+4. Start mitxonline and create a new account when logging in
 
 # Keycloak development guidance
 By following the below guidance, developer can ensure a high level of integrity and conformance across our configurations and customizations.
