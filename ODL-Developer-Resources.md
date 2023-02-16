@@ -7,6 +7,8 @@ This section provides instructions to setup Keycloak locally and apply the MIT O
 
 ## MIT ODL Keycloak local development configuration import
 
+## Configuring MIT ODL client applications (`mitxonline`)
+
 # Keycloak development guidance
 
 # Keycloak developer resources and materials
