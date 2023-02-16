@@ -34,6 +34,12 @@ The instructions below explain how to load a Keycloak configuration file which w
 * Realm HTML display name and Display name configuration
 * Preconfigured `mitxonline` client for use when running `mitxonline` locally.
 
+1. Use a new instance of Keycloak
+2. Create the following folder structure in the root of the Keycloak folder: `data/import/`
+3. Download [this realm export](https://gist.github.com/collinpreston/55ef556e79f5336a1bdf8ddd91b9f4f6) and place it in the import folder from step 1
+4. Start Keycloak with the following command: `bin/kc.sh start-dev --features=preview --spi-theme-static-max-age=-1 --spi-theme-cache-themes=false --spi-theme-cache-templates=false --import-realm`
+5. Go to http://localhost:8080/ and create a new admin user and password
+6. View the imported realm at http://localhost:8080/admin/master/console/#/local-development
 
 ## Connecting local client with local Keycloak (`mitxonline`)
 The instructions in this section will walk you through configuring your local [mitxonline](https://github.com/mitodl/mitxonline) instance to work your local instance of Keycloak.
