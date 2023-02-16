@@ -31,7 +31,6 @@ The instructions below explain how to load a Keycloak configuration file which w
 * Use ODL custom themes for Login, Account, Email
 * Define custom user attributes and validations required for `mitxonline`
 * Login screen user registration and forgot password configuration
-* Verify email configuration
 * Realm HTML display name and Display name configuration
 * Preconfigured `mitxonline` client for use when running `mitxonline` locally.
 
