@@ -44,7 +44,7 @@ By following the below guidance, developer can ensure a high level of integrity 
 * The Account Management API should be used when reading user data or making any user updates from client applications on the behalf of the user; for instance, updating a user attribute in Keycloak from a client application.  The reason for this is to allow reading and updates for information that is related to that user only, and to restrict a user from being able to update or read other user's information.
 * New objects should prepend "odl" where possible in order for other developers to sort and clearly identify all customizations.  This should apply to: scopes, user attributes, roles, etc.
 * Do not make changes to the master realm.
-* Achieving custom functionality through customizations should be done in a most conforming way, such that, Keycloak acknowledges the customization entry point as a conforming and public interface.  For most of our work, I imagine we should consider the following customization interfaces in order of least to most complex: theme customization, extend public SPI, extend private SPI, custom SPI.
+* Achieving custom functionality through customizations should be done in the least intrusive way, such that, Keycloak acknowledges the customization entry point as a conforming and public interface.  For most of our work, I imagine we should consider the following customization interfaces in order of least to most complex: theme customization, extend public SPI, extend private SPI, custom SPI.
 
 # Keycloak developer resources and materials
 UK Gov Keycloak theme: https://github.com/UKHomeOffice/keycloak-theme-govuk
