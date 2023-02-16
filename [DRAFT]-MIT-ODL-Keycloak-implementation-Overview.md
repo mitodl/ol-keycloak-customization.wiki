@@ -16,3 +16,17 @@ The diagram below shows a primitive overview of which applications a user will i
 * Password Reset: Users can reset their passwords via the Keycloak login page.  Users will be sent a password reset email with a link which allows them to reset their password.
 * Sign up: Users can register new accounts through the Keycloak registration process.
 * Authentication: Users login via their Keycloak username or email address and password, or choose to authenticate via Touchstone which is shown as an option on the Keycloak login screen.
+
+
+# Process Flows
+## First time user login and registration flow
+<img width="796" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219393032-a93697d6-68b5-46f8-bdd4-09bff10dd35d.png">
+
+## Existing user login flow
+<img width="814" alt="existing login flow" src="https://user-images.githubusercontent.com/8311573/219393277-1260ea11-e5ab-4d09-8cf6-c7be2844afbd.png">
+
+## User update from client application flow
+<img width="552" alt="user update from client" src="https://user-images.githubusercontent.com/8311573/219393513-a675d7cb-39dd-4f46-82b1-9c145457dfef.png">
+
+## Keycloak authorization flow
+<img width="481" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219393698-61a4a432-4bc2-4518-b6a8-2bb39bb0c04b.png">
