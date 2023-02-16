@@ -50,6 +50,7 @@ SOCIAL_AUTH_OIDC_SECRET={CLIENT SECRET FROM KEYCLOAK}
 USERINFO_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/userinfo
 ACCESS_TOKEN_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/token
 AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/auth
+```
 4. Retrieve the client secret from Keycloak by visiting http://localhost:8080/admin/master/console/#/local-development/clients/
 5. Assuming you used loaded the configuration from the "MIT ODL Keycloak local development configuration import" section above, click on the `mitxonline-client-id` client
 6. Click the "Credentials" tab
