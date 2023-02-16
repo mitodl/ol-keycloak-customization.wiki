@@ -23,12 +23,16 @@ All of the process flows below can be found [here](https://mitprod-my.sharepoint
 
 ## First time user registration and login flow
 This flow is executed when a user initiates a login from any ODL client application for the first time.  The user will need to create their ODL account through Keycloak or authenticate via Touchstone.  Once the user has completed the registration form and confirmed their email address, they will be redirected back to the client application that initialized the login process.  The client application will receive any user information requested at the start of the login process and can choose to create a new client user record or update an existing client user record.  The user will be logged in to the client application.
-<img width="796" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219393032-a93697d6-68b5-46f8-bdd4-09bff10dd35d.png">
+<img width="796" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219398625-297ace4b-cb71-436c-a2ac-4b0632cae458.png">
+
 
 ## Existing user login flow
+This flow describes the process followed when a user with an existing ODL account attempts login to an ODL client application which they have previously logged into, or logs into an ODL client application for the first time.  The latter scenario may require the user to enter additional details into a Keycloak form based on whether user attributes required by the client application are currently defined within the user's ODL account.
 <img width="814" alt="existing login flow" src="https://user-images.githubusercontent.com/8311573/219393277-1260ea11-e5ab-4d09-8cf6-c7be2844afbd.png">
 
 ## User update from client application flow
+This flow describes the process followed when an ODL client application attempts to update a user's ODL account via the Keycloak Account Management API.  This process might occur when an ODL client application allows users to access the application with minimal user information, but requires additional user information before allowing the user to perform certain actions, such as purchasing or registering for courses. 
+ In the flow shown, validations applied to the information input are applied by both the ODL client application as well as the Keycloak Account Management API.
 <img width="552" alt="user update from client" src="https://user-images.githubusercontent.com/8311573/219393513-a675d7cb-39dd-4f46-82b1-9c145457dfef.png">
 
 ## Keycloak authorization flow
