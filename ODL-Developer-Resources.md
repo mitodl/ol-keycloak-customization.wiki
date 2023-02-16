@@ -2,8 +2,10 @@ This page is intended to provide instructions, descriptions, and resources for O
 # Development Setup
 This section provides instructions to setup Keycloak locally and apply the MIT ODL customizations from this repository.
 ## Keycloak OOTB setup
+
 **Before you start**
 Be sure to have JDK 11 installed: https://openjdk.java.net/
+
 **Instructions**
 1. Visit https://www.keycloak.org/downloads and download the "Server" specified with "Distribution powered by Quarkus"
 2. Unzip the downloaded folder from step 1
@@ -22,6 +24,9 @@ To apply MIT ODL Keycloak custom themes from this repository to your local Keycl
 **Notes:** A theme's type refers to a single or collection of pages associated with a section of the application.  For instance, the theme type `login` can contain customizations that apply to the login page where an existing user would enter their username and password, but the `login` type can also contain customizations that apply to the registration page where the user would enter their account details (first name, last name) when creating their account.
 
 ## MIT ODL Keycloak local development configuration import
+**Before starting**
+Ensure that you have the `odltheme` with types `login`, `account`, and `email` within the Keycloak `themes` folder.
+
 The instructions below explain how to load a Keycloak configuration file which will pre-configure the following in Keycloak:
 * Use ODL custom themes for Login, Account, Email
 * Define custom user attributes and validations required for `mitxonline`
@@ -29,10 +34,6 @@ The instructions below explain how to load a Keycloak configuration file which w
 * Verify email configuration
 * Realm HTML display name and Display name configuration
 * Preconfigured `mitxonline` client for use when running `mitxonline` locally.
-
-**Before starting**
-Ensure that you have the `odltheme` with types `login`, `account`, and `email` within the Keycloak `themes` folder.
-HOLD
 
 
 ## Configuring MIT ODL client applications (`mitxonline`)
