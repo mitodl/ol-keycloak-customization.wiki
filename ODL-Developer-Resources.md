@@ -36,7 +36,27 @@ The instructions below explain how to load a Keycloak configuration file which w
 * Preconfigured `mitxonline` client for use when running `mitxonline` locally.
 
 
-## Configuring MIT ODL client applications (`mitxonline`)
+## Connecting local client with local Keycloak (`mitxonline`)
+The instructions in this section will walk you through configuring your local [mitxonline](https://github.com/mitodl/mitxonline) instance to work your local instance of Keycloak.
+
+1. It is assumed that you already have mitxonline up and running locally
+2. Check out the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
+3. Add the following to your `.env` file in `mitxonline`
+```
+SOCIAL_AUTH_OIDC_OIDC_ENDPOINT =http://host.docker.internal:8080/realms/local-development/
+OIDC_ENDPOINT=http://host.docker.internal:8080/realms/local-development/
+SOCIAL_AUTH_OIDC_KEY=mitxonline-client-id
+SOCIAL_AUTH_OIDC_SECRET={CLIENT SECRET FROM KEYCLOAK}
+USERINFO_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/userinfo
+ACCESS_TOKEN_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/token
+AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/auth
+4. Retrieve the client secret from Keycloak by visiting http://localhost:8080/admin/master/console/#/local-development/clients/
+5. Assuming you used loaded the configuration from the "MIT ODL Keycloak local development configuration import" section above, click on the `mitxonline-client-id` client
+6. Click the "Credentials" tab
+7. Copy the "Client secret" value and replace `{CLIENT SECRET FROM KEYCLOAK}` in your mitxonline `.env` with that value
+8. JWKS? COLLIN?
+
+## Connecting local client with hosted Keycloak
 
 # Keycloak development guidance
 By following the below guidance, developer can ensure a high level of integrity and conformance across our configurations and customizations.
