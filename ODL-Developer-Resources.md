@@ -18,6 +18,7 @@ To apply MIT ODL Keycloak custom themes from this repository to your local Keycl
 2. Copy the `/themes/odltheme` folder from this repository and paste it into the `/themes/` folder inside the Keycloak server folder
 3. Stop and start Keycloak
 4. You should now be able to use the odltheme for certain types by visiting https://{KEYCLOAK_BASE_URL}/admin/{REALM_NAME}/console , clicking "Realm settings" from the left menu bar, clicking the "Themes" tab and selecting the drop-down next to the different types shown.
+
 **Notes:** A theme's type refers to a single or collection of pages associated with a section of the application.  For instance, the theme type `login` can contain customizations that apply to the login page where an existing user would enter their username and password, but the `login` type can also contain customizations that apply to the registration page where the user would enter their account details (first name, last name) when creating their account.
 
 ## MIT ODL Keycloak local development configuration import
@@ -28,6 +29,7 @@ The instructions below explain how to load a Keycloak configuration file which w
 * Verify email configuration
 * Realm HTML display name and Display name configuration
 * Preconfigured `mitxonline` client for use when running `mitxonline` locally.
+
 **Before starting**
 Ensure that you have the `odltheme` with types `login`, `account`, and `email` within the Keycloak `themes` folder.
 HOLD
