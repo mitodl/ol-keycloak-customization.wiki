@@ -97,3 +97,6 @@ UK Gov Keycloak theme: https://github.com/UKHomeOffice/keycloak-theme-govuk
 
 Keycloak Account Management OpenAPI: https://gist.github.com/xgp/2d77cbebc6164160faae6aa77d127a57
 * This is a helpful resource to import into Postman and refer to as you integrate calls from your client applications.  The Account Management API is not well documented within the official Keycloak documentation - don't confuse it with the Admin API.  The Account Management API should be used when reading user data or making any user updates from client applications on the behalf of the user; for instance, updating a user attribute in Keycloak from a client application.  The reason for this is to allow reading and updates for information that is related to that user only, and to restrict a user from being able to update or read other user's information. 
+
+Recommended IDE
+* I found it was easiest to view the Keycloak source while using https://www.jetbrains.com/idea/. When customizing and extending Keycloak, it is helpful to have a copy of the Keycloak source code open in IntelliJ IDEA in order to create new theme templates or extend interfaces.
