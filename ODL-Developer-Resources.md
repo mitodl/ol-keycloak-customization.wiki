@@ -39,5 +39,11 @@ The instructions below explain how to load a Keycloak configuration file which w
 ## Configuring MIT ODL client applications (`mitxonline`)
 
 # Keycloak development guidance
+* The Account Management API should be used when reading user data or making any user updates from client applications on the behalf of the user; for instance, updating a user attribute in Keycloak from a client application.  The reason for this is to allow reading and updates for information that is related to that user only, and to restrict a user from being able to update or read other user's information. 
 
 # Keycloak developer resources and materials
+UK Gov Keycloak theme: https://github.com/UKHomeOffice/keycloak-theme-govuk
+* This is a helpful resource to see how to perform different theme customizations.
+
+Keycloak Account Management OpenAPI: https://gist.github.com/xgp/2d77cbebc6164160faae6aa77d127a57
+* This is a helpful resource to import into Postman and refer to as you integrate calls from your client applications.  The Account Management API is not well documented within the official Keycloak documentation - don't confuse it with the Admin API.  The Account Management API should be used when reading user data or making any user updates from client applications on the behalf of the user; for instance, updating a user attribute in Keycloak from a client application.  The reason for this is to allow reading and updates for information that is related to that user only, and to restrict a user from being able to update or read other user's information. 
