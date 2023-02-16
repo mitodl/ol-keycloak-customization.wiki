@@ -21,7 +21,8 @@ The diagram below shows a primitive overview of which applications a user will i
 # Process Flows
 All of the process flows below can be found [here](https://mitprod-my.sharepoint.com/:u:/g/personal/collinp_mit_edu/EePAyaemNrhKrVcqgmovykMBoLaTt0FHDG3IKmPAMt8eMw?e=QCr4pO).
 
-## First time user login and registration flow
+## First time user registration and login flow
+This flow is executed when a user initiates a login from any ODL client application for the first time.  The user will need to create their ODL account through Keycloak or authenticate via Touchstone.  Once the user has completed the registration form and confirmed their email address, they will be redirected back to the client application that initialized the login process.  The client application will receive any user information requested at the start of the login process and can choose to create a new client user record or update an existing client user record.  The user will be logged in to the client application.
 <img width="796" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219393032-a93697d6-68b5-46f8-bdd4-09bff10dd35d.png">
 
 ## Existing user login flow
