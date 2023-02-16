@@ -2,8 +2,23 @@ This page is intended to provide instructions, descriptions, and resources for O
 # Development Setup
 This section provides instructions to setup Keycloak locally and apply the MIT ODL customizations from this repository.
 ## Keycloak OOTB setup
+**Before you start**
+Be sure to have JDK 11 installed: https://openjdk.java.net/
+**Instructions**
+1. Visit https://www.keycloak.org/downloads and download the "Server" specified with "Distribution powered by Quarkus"
+2. Unzip the downloaded folder from step 1
+3. In a terminal, navigate to the folder produced from step 2
+4. Run `bin/kc.sh start-dev --features=preview --spi-theme-static-max-age=-1 --spi-theme-cache-themes=false --spi-theme-cache-templates=false` 
+5. Pretty quickly you should see `Running the server in development mode. DO NOT use this configuration in production.` and the output from step 4 should stop.  You can now visit http://localhost:8080/ and setup an administrator username and password.
+6. In order to stop Keycloak, you can press `control` and `c` on the keyboard.
 
 ## MIT ODL Keycloak custom themes
+To apply MIT ODL Keycloak custom themes from this repository to your local Keycloak instance, follow the instructions below:
+1. Download or clone this repository
+2. Copy the `/themes/odltheme` folder from this repository and paste it into the `/themes/` folder inside the Keycloak server folder.
+3. Stop and start Keycloak.
+4. You should now be able to use the odltheme for certain types by visiting https://{KEYCLOAK_BASE_URL}/admin/{REALM_NAME}/console , clicking "Realm settings" from the left menu bar, clicking the "Themes" tab and selecting the drop-down next to the different types shown.
+**Notes:** A theme's type refers to a single or collection of pages associated with a section of the application.  For instance, the theme type `login` can contain customizations that apply to the login page where an existing user would enter their username and password, but the `login` type can also contain customizations that apply to the registration page where the user would enter their account details (first name, last name) when creating their account.
 
 ## MIT ODL Keycloak local development configuration import
 
