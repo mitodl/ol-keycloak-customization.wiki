@@ -54,7 +54,10 @@ AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/prot
 5. Assuming you imported the configuration from the "MIT ODL Keycloak local development configuration import" section above, click on the `mitxonline-client-id` client
 6. Click the "Credentials" tab
 7. Copy the "Client secret" value and replace `{CLIENT SECRET FROM KEYCLOAK}` in your mitxonline `.env` with that value
-8. JWKS? COLLIN?
+8. Go back to Keycloak and click the "Keys" tab within the client configuration
+9. Turn on "Use JWKS URL" and complete the form which pops up.
+10. You should now be able to start mitoxnline locally, click the "Sign In" link in the top right corner of the mitxonline homepage and be redirected to Keycloak.  At the login page of Keycloak you will need to click "Create Account" and complete the registration form.  When you complete the form, you should be redirected back to mitxonline where your account will be created and you will be logged in.
+11. To give your user Django Admin permissions, go back to the Keycloak Administrative console and add your user to the `odl-client-django-admin` group.  Close the mitxonline browser (to end the session) and log back into mitxonline.  You will now have Django Admin access.
 
 ## Connecting local client with hosted Keycloak
 
