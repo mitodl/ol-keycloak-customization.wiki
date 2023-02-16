@@ -19,6 +19,8 @@ The diagram below shows a primitive overview of which applications a user will i
 
 
 # Process Flows
+All of the process flows below can be found [here](https://mitprod-my.sharepoint.com/:u:/g/personal/collinp_mit_edu/EePAyaemNrhKrVcqgmovykMBoLaTt0FHDG3IKmPAMt8eMw?e=QCr4pO).
+
 ## First time user login and registration flow
 <img width="796" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/219393032-a93697d6-68b5-46f8-bdd4-09bff10dd35d.png">
 
