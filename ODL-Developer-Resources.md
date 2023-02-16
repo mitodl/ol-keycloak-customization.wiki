@@ -40,6 +40,7 @@ The instructions below explain how to load a Keycloak configuration file which w
 4. Start Keycloak with the following command: `bin/kc.sh start-dev --features=preview --spi-theme-static-max-age=-1 --spi-theme-cache-themes=false --spi-theme-cache-templates=false --import-realm`
 5. Go to http://localhost:8080/ and create a new admin user and password
 6. View the imported realm at http://localhost:8080/admin/master/console/#/local-development
+7. Import the user attribute configuration by going to http://localhost:8080/admin/master/console/#/local-development/realm-settings/user-profile, clicking the "JSON editor" and pasting in the content from [here](https://gist.github.com/collinpreston/d137648cb9c0daa996125b6f179cfb0b)
 
 ## Connecting local client with local Keycloak (`mitxonline`)
 The instructions in this section will walk you through configuring your local [mitxonline](https://github.com/mitodl/mitxonline) instance to work your local instance of Keycloak.
