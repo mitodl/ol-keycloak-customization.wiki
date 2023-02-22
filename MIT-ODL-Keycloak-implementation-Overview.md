@@ -1,4 +1,4 @@
-This page serves to provide an overview of the functional and technical aspects of the Keycloak implementation for MIT ODL.
+This page serves to provide an overview of the functional aspects of the Keycloak implementation for MIT ODL.
 
 # Functional overview
 ## Keycloak and client attributed functionality
