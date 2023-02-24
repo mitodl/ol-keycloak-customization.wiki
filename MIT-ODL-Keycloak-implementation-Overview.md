@@ -30,7 +30,7 @@ This flow is executed when a user initiates a login from any ODL client applicat
 
 
 ## Existing user login flow
-This flow describes the process followed when a user with an existing ODL account attempts login to an ODL client application which they have previously logged into, or logs into an ODL client application for the first time.  The latter scenario may require the user to enter additional details into a Keycloak form based on whether user attributes required by the client application are currently defined within the user's ODL account.
+This flow describes the process followed when a user with an existing ODL account attempts login to an ODL client application which they have previously logged into, or logs into an ODL client application for the first time.  The latter scenario may require the user to enter additional details into a Keycloak form based on whether user attributes required by the client application are currently defined within the user's ODL account.  This flow also demonstrates the various screens that a user will be presented when signing in.  The user first enters their email address or username at the main login page.  Keycloak will then redirect the user to a third party identity provider (such as Touchstone) if the user's account was originally created via authentication with that third party, or the user will be shown the password form if the user's account was originally created using the Keycloak registration form.
 
 <img width="803" alt="ODL Keycloak SSO Architectural Design" src="https://user-images.githubusercontent.com/8311573/221254449-9421ba2e-b38c-40a5-879b-02f544c553d7.png">
 
