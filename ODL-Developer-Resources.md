@@ -50,10 +50,10 @@ The instructions in this section will walk you through configuring your local [m
 2. Checkout the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
 3. Add the following to your `.env` file in `mitxonline`
 ```
-SOCIAL_AUTH_OIDC_OIDC_ENDPOINT =http://host.docker.internal:8080/realms/local-development/
-OIDC_ENDPOINT=http://host.docker.internal:8080/realms/local-development/
-SOCIAL_AUTH_OIDC_KEY=mitxonline-client-id
-SOCIAL_AUTH_OIDC_SECRET={CLIENT SECRET FROM KEYCLOAK}
+SOCIAL_AUTH_ODL_OIDC_OIDC_ENDPOINT =http://host.docker.internal:8080/realms/local-development/
+ODL_OIDC_ENDPOINT=http://host.docker.internal:8080/realms/local-development/
+SOCIAL_AUTH_ODL_OIDC_OIDC_KEY=mitxonline-client-id
+SOCIAL_AUTH_ODL_OIDC_OIDC_SECRET={CLIENT SECRET FROM KEYCLOAK}
 USERINFO_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/userinfo
 ACCESS_TOKEN_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/token
 AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/auth
