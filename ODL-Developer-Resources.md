@@ -71,13 +71,13 @@ AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/prot
 You can use the instructions in this section to connect your local mitxonline instance with the hosted instance of keycloak at https://keycloak-ci.odl.mit.edu/.
 1. Add the below information to your `.env` in mitxonline
 ```
-SOCIAL_AUTH_OIDC_OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/master
-OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/master
+SOCIAL_AUTH_OIDC_OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/local
+OIDC_ENDPOINT=https://keycloak-ci.odl.mit.edu/realms/local
 SOCIAL_AUTH_OIDC_KEY=mitxonline-client-id
 SOCIAL_AUTH_OIDC_SECRET={CLIENT_SECRET_FROM_KEYCLOAK}
-USERINFO_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/userinfo
-ACCESS_TOKEN_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/token
-AUTHORIZATION_URL=https://keycloak-ci.odl.mit.edu/realms/master/protocol/openid-connect/auth
+USERINFO_URL=https://keycloak-ci.odl.mit.edu/realms/local/protocol/openid-connect/userinfo
+ACCESS_TOKEN_URL=https://keycloak-ci.odl.mit.edu/realms/local/protocol/openid-connect/token
+AUTHORIZATION_URL=https://keycloak-ci.odl.mit.edu/realms/local/protocol/openid-connect/auth
 ```
 2. Get the value for `CLIENT_SECRET_FROM_KEYCLOAK` from another team member or find the client in the Keycloak Administrative Console
 3. Checkout the following branch https://github.com/mitodl/mitxonline/tree/collins-oidc-test-demo
