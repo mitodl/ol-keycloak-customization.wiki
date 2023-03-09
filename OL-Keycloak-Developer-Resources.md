@@ -1,6 +1,6 @@
-This page is intended to provide instructions, descriptions, and resources for ODL Keycloak developers.
+This page is intended to provide instructions, descriptions, and resources for OL Keycloak developers.
 # Development Setup
-This section provides instructions to setup Keycloak locally and apply the MIT ODL customizations from this repository.
+This section provides instructions to setup Keycloak locally and apply the MIT OL customizations from this repository.
 ## Keycloak OOTB setup
 
 **Before you start**
@@ -14,8 +14,8 @@ Be sure to have JDK 11 installed: https://openjdk.java.net/
 5. Pretty quickly you should see `Running the server in development mode. DO NOT use this configuration in production.` and the output from step 4 should stop.  You can now visit http://localhost:8080/ and setup an administrator username and password.
 6. In order to stop Keycloak, you can press `control` and `c` on the keyboard.
 
-## MIT ODL Keycloak custom themes
-To apply MIT ODL Keycloak custom themes from this repository to your local Keycloak instance, follow the instructions below:
+## MIT OL Keycloak custom themes
+To apply MIT OL Keycloak custom themes from this repository to your local Keycloak instance, follow the instructions below:
 1. Download or clone this repository
 2. Copy the `/themes/odltheme` folder from this repository and paste it into the `/themes/` folder inside the Keycloak server folder
 3. Stop and start Keycloak
@@ -23,12 +23,12 @@ To apply MIT ODL Keycloak custom themes from this repository to your local Keycl
 
 **Notes:** A theme's type refers to a single or collection of pages associated with a section of the application.  For instance, the theme type `login` can contain customizations that apply to the login page where an existing user would enter their username and password, but the `login` type can also contain customizations that apply to the registration page where the user would enter their account details (first name, last name) when creating their account.
 
-## MIT ODL Keycloak local development configuration import
+## MIT OL Keycloak local development configuration import
 **Before starting**
 Ensure that you have the `odltheme` with types `login`, `account`, and `email` within the Keycloak `themes` folder.
 
 The instructions below explain how to load a Keycloak configuration file which will pre-configure the following in Keycloak:
-* Use ODL custom themes for Login, Account, Email
+* Use OL custom themes for Login, Account, Email
 * Define custom user attributes and validations required for `mitxonline`
 * Login screen user registration and forgot password configuration
 * Realm HTML display name and Display name configuration
@@ -59,7 +59,7 @@ ACCESS_TOKEN_URL=http://host.docker.internal:8080/realms/local-development/proto
 AUTHORIZATION_URL=http://host.docker.internal:8080/realms/local-development/protocol/openid-connect/auth
 ```
 4. Retrieve the client secret from Keycloak by visiting http://localhost:8080/admin/master/console/#/local-development/clients/
-5. Assuming you imported the configuration from the "MIT ODL Keycloak local development configuration import" section above, click on the `mitxonline-client-id` client
+5. Assuming you imported the configuration from the "MIT OL Keycloak local development configuration import" section above, click on the `mitxonline-client-id` client
 6. Click the "Credentials" tab
 7. Copy the "Client secret" value and replace `{CLIENT SECRET FROM KEYCLOAK}` in your mitxonline `.env` with that value
 8. Go back to Keycloak and click the "Keys" tab within the client configuration
@@ -87,7 +87,7 @@ AUTHORIZATION_URL=https://keycloak-ci.odl.mit.edu/realms/local/protocol/openid-c
 By following the below guidance, developer can ensure a high level of integrity and conformance across our configurations and customizations.
 
 * The Account Management API should be used when reading user data or making any user updates from client applications on the behalf of the user; for instance, updating a user attribute in Keycloak from a client application.  The reason for this is to allow reading and updates for information that is related to that user only, and to restrict a user from being able to update or read other user's information.
-* New objects should prepend "odl" where possible in order for other developers to sort and clearly identify all customizations.  This should apply to: scopes, user attributes, roles, etc.
+* New objects should prepend "ol" where possible in order for other developers to sort and clearly identify all customizations.  This should apply to: scopes, user attributes, roles, etc.
 * Do not make changes to the master realm.
 * Achieving custom functionality through customizations should be done in the least intrusive way, such that, Keycloak acknowledges the customization entry point as a conforming and public interface.  For most of our work, I imagine we should consider the following customization interfaces in order of least to most complex: theme customization, extend public SPI, extend private SPI, custom SPI.
 
